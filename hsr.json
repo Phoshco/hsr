@@ -1001,6 +1001,28 @@
         "pmx": "Aha.pmx"
     },
 	{
+        "id": 20000092,
+        "name": "Ellen Joe (HSR)",
+        "weaponType": "Destruction",
+        "element": "Ice",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "hsr/chars/Ellen Joe",
+        "image": "hsr/HSR/Ellen Joe.png",
+        "pmx": "Ellen Joe.pmx"
+    },
+	{
+        "id": 20000093,
+        "name": "Astra Yao (HSR)",
+        "weaponType": "Harmony",
+        "element": "Quantum",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "hsr/chars/Astra Yao",
+        "image": "hsr/HSR/Astra Yao.png",
+        "pmx": "Astra Yao.pmx"
+    },
+	{
         "id": 20000100,
         "name": "Obsidian",
         "weaponType": "Universal",
