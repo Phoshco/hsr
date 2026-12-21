@@ -1023,7 +1023,29 @@
         "pmx": "Astra Yao.pmx"
     },
 	{
-        "id": 20000100,
+        "id": 20000094,
+        "name": "Hearthlorn",
+        "weaponType": "Harmony",
+        "element": "Physical",
+        "gender": "Male",
+        "rarity": 5,
+        "directory": "hsr/chars/Hearthlorn",
+        "image": "hsr/HSR/Hearthlorn.png",
+        "pmx": "Hearthlorn.pmx"
+    },
+	{
+        "id": 20000109,
+        "name": "Opal",
+        "weaponType": "Universal",
+        "element": "Universal",
+        "gender": "Male",
+        "rarity": 6,
+        "directory": "hsr/chars/Opal",
+        "image": "hsr/HSR/Opal.png",
+        "pmx": "Opal.pmx"
+    },
+	{
+        "id": 20000110,
         "name": "Obsidian",
         "weaponType": "Universal",
         "element": "Universal",

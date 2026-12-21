@@ -121,6 +121,17 @@
         "pmx": "景元.pmx"
     },
 	{
+        "id": 20000979,
+        "name": "Yao Guang",
+        "weaponType": "Elation",
+        "element": "Physical",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "hsr/chars/Yao Guang/Yao Guang skin",
+        "image": "hsr/HSR/Yao Guang.png",
+        "pmx": "Yao Guang.pmx"
+    },
+	{
         "id": 20000079,
         "name": "Yao Guang",
         "weaponType": "Elation",
