@@ -1034,6 +1034,17 @@
         "pmx": "Hearthlorn.pmx"
     },
 	{
+        "id": 20000095,
+        "name": "Firefly Afterflare",
+        "weaponType": "Finality",
+        "element": "Fire",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "hsr/chars/Firefly Afterflare",
+        "image": "hsr/HSR/Firefly Afterflare.png",
+        "pmx": "Firefly Afterflare.pmx"
+    },
+	{
         "id": 20000109,
         "name": "Opal",
         "weaponType": "Universal",
